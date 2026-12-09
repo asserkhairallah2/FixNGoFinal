@@ -1,0 +1,266 @@
+{
+  "info": {
+    "_postman_id": "9f8c2d10-5b4a-4e21-9a77-de01f1x90001",
+    "name": "FixNGo — DEPI .NET Full Stack Graduation Project API (v1)",
+    "description": "End-to-end REST API collection for FixNGo (ASP.NET Core 8 Clean Architecture). Start the server via start.bat (http://localhost:5080) and run 'Login' to automatically populate {{accessToken}}.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5080", "type": "string" },
+    { "key": "accessToken", "value": "", "type": "string" },
+    { "key": "refreshToken", "value": "", "type": "string" },
+    { "key": "requestId", "value": "", "type": "string" },
+    { "key": "invoiceId", "value": "", "type": "string" }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      { "key": "token", "value": "{{accessToken}}", "type": "string" }
+    ]
+  },
+  "item": [
+    {
+      "name": "1. System & Health",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/health"
+          }
+        },
+        {
+          "name": "System Status",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/system/status"
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Authentication & Security",
+      "item": [
+        {
+          "name": "Signup (CarOwner)",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"DEPI Reviewer\",\n  \"email\": \"reviewer@fixngo.test\",\n  \"phone\": \"+201012345678\",\n  \"password\": \"FixNGo@2026!\",\n  \"role\": \"CarOwner\"\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/auth/signup"
+          }
+        },
+        {
+          "name": "Login (Auto-saves accessToken)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const res = pm.response.json();",
+                  "const token = res?.auth?.accessToken || res?.accessToken;",
+                  "const refresh = res?.auth?.refreshToken || res?.refreshToken;",
+                  "if (token) pm.collectionVariables.set('accessToken', token);",
+                  "if (refresh) pm.collectionVariables.set('refreshToken', refresh);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identifier\": \"ahmed.hassan0001@dummy.fixngo.test\",\n  \"password\": \"FixNGo@2026\"\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/auth/login"
+          }
+        },
+        {
+          "name": "Get Current User Profile (/auth/me)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/auth/me"
+          }
+        },
+        {
+          "name": "Get Two-Factor Status (/auth/2fa/status)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/auth/2fa/status"
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Vehicles & Geospatial Lookups",
+      "item": [
+        {
+          "name": "Bootstrap Reference Lookups",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/lookups/bootstrap"
+          }
+        },
+        {
+          "name": "Geocode Search (Cairo)",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/lookups/geocode?q=Maadi"
+          }
+        },
+        {
+          "name": "List Owner Vehicles",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/vehicles"
+          }
+        },
+        {
+          "name": "Add Vehicle",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"make\": \"Toyota\",\n  \"model\": \"Corolla\",\n  \"year\": 2023,\n  \"plate\": \"ق هـ ر 4210\",\n  \"color\": \"Silver\",\n  \"fuel\": \"Petrol\",\n  \"isPrimary\": true\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/vehicles"
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Roadside Requests, Matching & Quotes",
+      "item": [
+        {
+          "name": "List Requests",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/requests"
+          }
+        },
+        {
+          "name": "Get Request Details",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/requests/{{requestId}}"
+          }
+        },
+        {
+          "name": "Find Nearby Ranked Candidates",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/requests/{{requestId}}/candidates?sort=nearest"
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Payments — Stripe & Two-Party Cash Handshake",
+      "item": [
+        {
+          "name": "Get Invoice for Request",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/payments/invoices/request/{{requestId}}"
+          }
+        },
+        {
+          "name": "Customer Selects Cash Payment (Pending Provider Confirmation)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"method\": \"Cash\"\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/payments/invoices/{{invoiceId}}/pay"
+          }
+        },
+        {
+          "name": "Provider Confirms Cash Received (Settles Invoice & Completes Request)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"collectedMinor\": 20000,\n  \"note\": \"Collected in person\"\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/payments/requests/{{requestId}}/confirm-cash-received"
+          }
+        },
+        {
+          "name": "Create Stripe PaymentIntent",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{}" },
+            "url": "{{baseUrl}}/api/v1/payments/invoices/{{invoiceId}}/stripe/intent"
+          }
+        },
+        {
+          "name": "Provider Wallet Ledger",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/payments/wallet"
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Service Centers & Bookings",
+      "item": [
+        {
+          "name": "List Verified Service Centers",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/centers"
+          }
+        },
+        {
+          "name": "List Bookings",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/centers/bookings"
+          }
+        }
+      ]
+    },
+    {
+      "name": "7. Admin Dashboard & Governance",
+      "item": [
+        {
+          "name": "Admin Dashboard KPIs",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/dashboard"
+          }
+        },
+        {
+          "name": "KYC Verification Queue",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/kyc/queue"
+          }
+        },
+        {
+          "name": "Audit Logs",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/admin/audit"
+          }
+        }
+      ]
+    }
+  ]
+}

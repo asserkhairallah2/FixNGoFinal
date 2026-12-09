@@ -1,0 +1,1570 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2396" height="2448" viewBox="0 0 2396 2448" style="font-family: 'Segoe UI', Inter, system-ui, -apple-system, sans-serif; background: #F8FAFC;">
+
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.07" />
+    </filter>
+    <marker id="manyCrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 6 L 11 6 M 11 1 L 3 6 L 11 11" fill="none" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+    <marker id="oneTick" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 3 1 L 3 9" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="2396" height="98" fill="#0F172A" />
+<rect x="0" y="94" width="2396" height="4" fill="#E51C23" />
+<text x="48" y="42" fill="#FFFFFF" font-size="26" font-weight="800">FixNGo — Relational Database Entity Relationship Diagram (ERD)</text>
+<text x="48" y="72" fill="#CBD5E1" font-size="14" font-weight="500">DEPI (.NET Full Stack Track) Graduation Project  ·  ASP.NET Core 8 + EF Core 8 (SQL Server &amp; SQLite)  ·  60 Domain Entities / 61 Physical Tables</text>
+<rect x="1756" y="22" width="592" height="52" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+<rect x="1772" y="37" width="28" height="20" rx="4" fill="#FEF3C7" stroke="#F59E0B"/><text x="1786" y="51" text-anchor="middle" fill="#B45309" font-size="10" font-weight="800">PK</text>
+<text x="1808" y="52" fill="#E2E8F0" font-size="12" font-weight="600">Primary Key</text>
+<rect x="1906" y="37" width="28" height="20" rx="4" fill="#DBEAFE" stroke="#3B82F6"/><text x="1920" y="51" text-anchor="middle" fill="#1D4ED8" font-size="10" font-weight="800">FK</text>
+<text x="1942" y="52" fill="#E2E8F0" font-size="12" font-weight="600">Foreign Key</text>
+<line x1="2041" y1="47" x2="2101" y2="47" stroke="#94A3B8" stroke-width="2" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<text x="2114" y="52" fill="#E2E8F0" font-size="12" font-weight="600">1 : N Foreign Key Relationship</text>
+<rect x="48" y="128" width="330" height="1852" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="48" y="128" width="330" height="34" rx="14" fill="#1D4ED8" />
+<rect x="48" y="148" width="330" height="14" fill="#1D4ED8" />
+<text x="64" y="150" fill="#FFFFFF" font-size="13.5" font-weight="800">Identity &amp; Providers</text>
+<rect x="442" y="128" width="330" height="1532" rx="14" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="442" y="128" width="330" height="34" rx="14" fill="#DC2626" />
+<rect x="442" y="148" width="330" height="14" fill="#DC2626" />
+<text x="458" y="150" fill="#FFFFFF" font-size="13.5" font-weight="800">Vehicles &amp; Roadside Core</text>
+<rect x="836" y="128" width="330" height="1354" rx="14" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="836" y="128" width="330" height="34" rx="14" fill="#B91C1C" />
+<rect x="836" y="148" width="330" height="14" fill="#B91C1C" />
+<text x="852" y="150" fill="#FFFFFF" font-size="13.5" font-weight="800">Dispatch, Quotes &amp; Disputes</text>
+<rect x="1230" y="128" width="330" height="1712" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1230" y="128" width="330" height="34" rx="14" fill="#0F766E" />
+<rect x="1230" y="148" width="330" height="14" fill="#0F766E" />
+<text x="1246" y="150" fill="#FFFFFF" font-size="13.5" font-weight="800">Service Centers &amp; Bookings</text>
+<rect x="1624" y="128" width="330" height="2070" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="1624" y="128" width="330" height="34" rx="14" fill="#B45309" />
+<rect x="1624" y="148" width="330" height="14" fill="#B45309" />
+<text x="1640" y="150" fill="#FFFFFF" font-size="13.5" font-weight="800">Invoices, Payments &amp; Wallets</text>
+<rect x="2018" y="128" width="330" height="2248" rx="14" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.5" stroke-dasharray="5,3"/>
+<rect x="2018" y="128" width="330" height="34" rx="14" fill="#6D28D9" />
+<rect x="2018" y="148" width="330" height="14" fill="#6D28D9" />
+<text x="2034" y="150" fill="#FFFFFF" font-size="13.5" font-weight="800">Chat, Reviews, Safety &amp; Audit</text>
+<path d="M 360 189 L 380 189 L 380 516 L 360 516" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 384 189 L 384 1012 L 360 1012" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 388 189 L 388 1210 L 360 1210" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 392 189 L 392 1508 L 360 1508" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 1479 L 396 1479 L 396 1806 L 360 1806" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 854 1279 L 812 1279 L 812 1806 L 360 1806" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 422 189 L 422 218 L 460 218" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 467 L 802 467 L 802 614 L 754 614" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 723 L 770 723 L 770 950 L 754 950" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 398 189 L 398 1208 L 460 1208" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 402 189 L 402 1208 L 460 1208" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 189 L 782 189 L 782 1208 L 754 1208" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 1179 L 786 1179 L 786 1506 L 754 1506" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 414 189 L 414 218 L 854 218" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 1179 L 812 1179 L 812 218 L 854 218" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 1179 L 816 1179 L 816 516 L 854 516" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1148 487 L 1196 487 L 1196 814 L 1148 814" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 1179 L 788 1179 L 788 992 L 854 992" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1148 1279 L 1168 1279 L 1168 1170 L 1148 1170" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 1179 L 796 1179 L 796 1170 L 854 1170" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 406 189 L 406 218 L 1248 218" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 189 L 1574 189 L 1574 516 L 1542 516" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 189 L 1578 189 L 1578 734 L 1542 734" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 189 L 1582 189 L 1582 952 L 1542 952" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 189 L 1586 189 L 1586 1110 L 1542 1110" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 189 L 1590 189 L 1590 1288 L 1542 1288" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 394 189 L 394 1288 L 1248 1288" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 487 L 1562 487 L 1562 1288 L 1542 1288" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 189 L 796 189 L 796 1288 L 1248 1288" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 923 L 1570 923 L 1570 1586 L 1542 1586" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 1259 L 1574 1259 L 1574 1586 L 1542 1586" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 189 L 1578 189 L 1578 1586 L 1542 1586" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 1081 L 1582 1081 L 1582 1586 L 1542 1586" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 1259 L 1604 1259 L 1604 218 L 1642 218" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 1179 L 820 1179 L 820 218 L 1642 218" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 1259 L 1576 1259 L 1576 516 L 1642 516" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 1179 L 792 1179 L 792 516 L 1642 516" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 402 189 L 402 814 L 1642 814" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1148 963 L 1194 963 L 1194 1092 L 1642 1092" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1936 487 L 1968 487 L 1968 1092 L 1936 1092" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 414 189 L 414 1390 L 1642 1390" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 418 189 L 418 1508 L 1642 1508" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1936 1361 L 1980 1361 L 1980 1508 L 1936 1508" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 426 189 L 426 1726 L 1642 1726" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1936 1697 L 1952 1697 L 1952 1964 L 1936 1964" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 398 189 L 398 1964 L 1642 1964" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 1542 1259 L 1584 1259 L 1584 218 L 2036 218" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 754 1179 L 800 1179 L 800 218 L 2036 218" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 2330 189 L 2362 189 L 2362 416 L 2330 416" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 414 189 L 414 992 L 2036 992" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 418 189 L 418 1230 L 2036 1230" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 2330 1201 L 2374 1201 L 2374 1508 L 2330 1508" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 426 189 L 426 1706 L 2036 1706" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 394 189 L 394 1924 L 2036 1924" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<path d="M 360 189 L 398 189 L 398 1924 L 2036 1924" fill="none" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.35" stroke-linejoin="round" marker-start="url(#oneTick)" marker-end="url(#manyCrow)"/>
+<g filter="url(#cardShadow)">
+  <rect x="66" y="174" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="66" y="174" width="294" height="30" rx="9" fill="#1D4ED8"/>
+  <rect x="66" y="195" width="294" height="9" fill="#1D4ED8"/>
+  <text x="78" y="194" fill="#FFFFFF" font-size="12.5" font-weight="800">Users</text>
+  <text x="350" y="193" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">28 cols</text>
+  <rect x="74" y="210" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="85" y="220" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="102" y="220" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="350" y="220" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="68" y="227" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="240" fill="#475569" font-size="10.8" font-weight="500">AreaLabel</text>
+  <text x="350" y="240" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="102" y="260" fill="#475569" font-size="10.8" font-weight="500">AvatarFileId</text>
+  <text x="350" y="260" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="68" y="267" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="280" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="350" y="280" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="102" y="300" fill="#475569" font-size="10.8" font-weight="500">DeletionRequestedAt</text>
+  <text x="350" y="300" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <rect x="68" y="307" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="320" fill="#0F172A" font-size="10.8" font-weight="500">Email</text>
+  <text x="350" y="320" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(254)</text>
+  <text x="102" y="340" fill="#0F172A" font-size="10.8" font-weight="500">EmailVerified</text>
+  <text x="350" y="340" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <rect x="68" y="347" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="360" fill="#0F172A" font-size="10.8" font-weight="500">FullName</text>
+  <text x="350" y="360" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(120)</text>
+  <text x="102" y="380" fill="#0F172A" font-size="10.8" font-weight="500">IsSuperAdmin</text>
+  <text x="350" y="380" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <rect x="68" y="387" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="400" fill="#0F172A" font-size="10.8" font-weight="500">KycStatus</text>
+  <text x="350" y="400" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="102" y="420" fill="#0F172A" font-size="10.8" font-weight="500">Language</text>
+  <text x="350" y="420" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="102" y="440" fill="#64748B" font-size="10" font-style="italic">+ 16 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="66" y="472" width="294" height="240" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="66" y="472" width="294" height="30" rx="9" fill="#1D4ED8"/>
+  <rect x="66" y="493" width="294" height="9" fill="#1D4ED8"/>
+  <text x="78" y="492" fill="#FFFFFF" font-size="12.5" font-weight="800">Sessions</text>
+  <text x="350" y="491" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">10 cols</text>
+  <rect x="74" y="508" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="85" y="518" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="102" y="518" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="350" y="518" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="68" y="525" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="74" y="528" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="85" y="538" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="102" y="538" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="350" y="538" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="102" y="558" fill="#475569" font-size="10.8" font-weight="500">CityLabel</text>
+  <text x="350" y="558" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="68" y="565" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="578" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="350" y="578" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="102" y="598" fill="#475569" font-size="10.8" font-weight="500">DeviceLabel</text>
+  <text x="350" y="598" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="68" y="605" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="618" fill="#0F172A" font-size="10.8" font-weight="500">ExpiresAt</text>
+  <text x="350" y="618" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="102" y="638" fill="#475569" font-size="10.8" font-weight="500">IpAddress</text>
+  <text x="350" y="638" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="68" y="645" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="658" fill="#0F172A" font-size="10.8" font-weight="500">IsCurrent</text>
+  <text x="350" y="658" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="102" y="678" fill="#0F172A" font-size="10.8" font-weight="500">RefreshTokenHash</text>
+  <text x="350" y="678" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(128)</text>
+  <rect x="68" y="685" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="698" fill="#475569" font-size="10.8" font-weight="500">RevokedAt</text>
+  <text x="350" y="698" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="66" y="730" width="294" height="220" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="66" y="730" width="294" height="30" rx="9" fill="#1D4ED8"/>
+  <rect x="66" y="751" width="294" height="9" fill="#1D4ED8"/>
+  <text x="78" y="750" fill="#FFFFFF" font-size="12.5" font-weight="800">OtpCodes</text>
+  <text x="350" y="749" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">9 cols</text>
+  <rect x="74" y="766" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="85" y="776" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="102" y="776" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="350" y="776" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="68" y="783" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="796" fill="#0F172A" font-size="10.8" font-weight="500">Attempts</text>
+  <text x="350" y="796" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int</text>
+  <text x="102" y="816" fill="#0F172A" font-size="10.8" font-weight="500">CodeHash</text>
+  <text x="350" y="816" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="68" y="823" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="836" fill="#0F172A" font-size="10.8" font-weight="500">Consumed</text>
+  <text x="350" y="836" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="102" y="856" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="350" y="856" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="68" y="863" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="876" fill="#0F172A" font-size="10.8" font-weight="500">ExpiresAt</text>
+  <text x="350" y="876" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="102" y="896" fill="#0F172A" font-size="10.8" font-weight="500">Purpose</text>
+  <text x="350" y="896" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+  <rect x="68" y="903" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="916" fill="#0F172A" font-size="10.8" font-weight="500">ResendCount</text>
+  <text x="350" y="916" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int</text>
+  <text x="102" y="936" fill="#0F172A" font-size="10.8" font-weight="500">Target</text>
+  <text x="350" y="936" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="66" y="968" width="294" height="180" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="66" y="968" width="294" height="30" rx="9" fill="#1D4ED8"/>
+  <rect x="66" y="989" width="294" height="9" fill="#1D4ED8"/>
+  <text x="78" y="988" fill="#FFFFFF" font-size="12.5" font-weight="800">PasswordResetTokens</text>
+  <text x="350" y="987" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">7 cols</text>
+  <rect x="74" y="1004" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="85" y="1014" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="102" y="1014" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="350" y="1014" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="68" y="1021" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="74" y="1024" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="85" y="1034" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="102" y="1034" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="350" y="1034" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="102" y="1054" fill="#0F172A" font-size="10.8" font-weight="500">Consumed</text>
+  <text x="350" y="1054" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <rect x="68" y="1061" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1074" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="350" y="1074" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="102" y="1094" fill="#0F172A" font-size="10.8" font-weight="500">ExpiresAt</text>
+  <text x="350" y="1094" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="68" y="1101" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1114" fill="#0F172A" font-size="10.8" font-weight="500">Purpose</text>
+  <text x="350" y="1114" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="102" y="1134" fill="#0F172A" font-size="10.8" font-weight="500">TokenHash</text>
+  <text x="350" y="1134" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="66" y="1166" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="66" y="1166" width="294" height="30" rx="9" fill="#1D4ED8"/>
+  <rect x="66" y="1187" width="294" height="9" fill="#1D4ED8"/>
+  <text x="78" y="1186" fill="#FFFFFF" font-size="12.5" font-weight="800">ProviderProfiles</text>
+  <text x="350" y="1185" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">19 cols</text>
+  <rect x="74" y="1202" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="85" y="1212" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="102" y="1212" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="350" y="1212" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="68" y="1219" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="74" y="1222" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="85" y="1232" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="102" y="1232" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="350" y="1232" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="102" y="1252" fill="#0F172A" font-size="10.8" font-weight="500">CompletedJobs</text>
+  <text x="350" y="1252" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int</text>
+  <rect x="68" y="1259" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1272" fill="#475569" font-size="10.8" font-weight="500">CoverageArea</text>
+  <text x="350" y="1272" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="102" y="1292" fill="#0F172A" font-size="10.8" font-weight="500">CoverageRadiusKm</text>
+  <text x="350" y="1292" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float</text>
+  <rect x="68" y="1299" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1312" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="350" y="1312" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="102" y="1332" fill="#0F172A" font-size="10.8" font-weight="500">ExpertiseJson</text>
+  <text x="350" y="1332" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="68" y="1339" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1352" fill="#0F172A" font-size="10.8" font-weight="500">IsOnline</text>
+  <text x="350" y="1352" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="102" y="1372" fill="#475569" font-size="10.8" font-weight="500">LastHeartbeatAt</text>
+  <text x="350" y="1372" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <rect x="68" y="1379" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1392" fill="#475569" font-size="10.8" font-weight="500">Latitude</text>
+  <text x="350" y="1392" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float?</text>
+  <text x="102" y="1412" fill="#475569" font-size="10.8" font-weight="500">Longitude</text>
+  <text x="350" y="1412" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float?</text>
+  <text x="102" y="1432" fill="#64748B" font-size="10" font-style="italic">+ 8 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="66" y="1464" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="66" y="1464" width="294" height="30" rx="9" fill="#1D4ED8"/>
+  <rect x="66" y="1485" width="294" height="9" fill="#1D4ED8"/>
+  <text x="78" y="1484" fill="#FFFFFF" font-size="12.5" font-weight="800">KycApplications</text>
+  <text x="350" y="1483" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">14 cols</text>
+  <rect x="74" y="1500" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="85" y="1510" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="102" y="1510" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="350" y="1510" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="68" y="1517" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="74" y="1520" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="85" y="1530" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="102" y="1530" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="350" y="1530" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="102" y="1550" fill="#475569" font-size="10.8" font-weight="500">Address</text>
+  <text x="350" y="1550" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="68" y="1557" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1570" fill="#0F172A" font-size="10.8" font-weight="500">ApplicantType</text>
+  <text x="350" y="1570" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="102" y="1590" fill="#475569" font-size="10.8" font-weight="500">BusinessName</text>
+  <text x="350" y="1590" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="68" y="1597" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1610" fill="#0F172A" font-size="10.8" font-weight="500">Code</text>
+  <text x="350" y="1610" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+  <text x="102" y="1630" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="350" y="1630" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="68" y="1637" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1650" fill="#475569" font-size="10.8" font-weight="500">Latitude</text>
+  <text x="350" y="1650" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float?</text>
+  <text x="102" y="1670" fill="#475569" font-size="10.8" font-weight="500">Longitude</text>
+  <text x="350" y="1670" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float?</text>
+  <rect x="68" y="1677" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1690" fill="#475569" font-size="10.8" font-weight="500">ReviewedAt</text>
+  <text x="350" y="1690" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <text x="102" y="1710" fill="#475569" font-size="10.8" font-weight="500">ReviewedBy</text>
+  <text x="350" y="1710" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <text x="102" y="1730" fill="#64748B" font-size="10" font-style="italic">+ 3 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="66" y="1762" width="294" height="200" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="66" y="1762" width="294" height="30" rx="9" fill="#1D4ED8"/>
+  <rect x="66" y="1783" width="294" height="9" fill="#1D4ED8"/>
+  <text x="78" y="1782" fill="#FFFFFF" font-size="12.5" font-weight="800">KycDocuments</text>
+  <text x="350" y="1781" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">8 cols</text>
+  <rect x="74" y="1798" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="85" y="1808" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="102" y="1808" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="350" y="1808" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="68" y="1815" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="74" y="1818" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="85" y="1828" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="102" y="1828" fill="#0F172A" font-size="10.8" font-weight="700">ApplicationId</text>
+  <text x="350" y="1828" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="74" y="1838" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="85" y="1848" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="102" y="1848" fill="#0F172A" font-size="10.8" font-weight="700">FileId</text>
+  <text x="350" y="1848" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="68" y="1855" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1868" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="350" y="1868" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="102" y="1888" fill="#0F172A" font-size="10.8" font-weight="500">DocumentType</text>
+  <text x="350" y="1888" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="68" y="1895" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1908" fill="#475569" font-size="10.8" font-weight="500">ReviewNote</text>
+  <text x="350" y="1908" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="102" y="1928" fill="#475569" font-size="10.8" font-weight="500">ReviewedAt</text>
+  <text x="350" y="1928" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <rect x="68" y="1935" width="290" height="20" fill="#F8FAFC"/>
+  <text x="102" y="1948" fill="#0F172A" font-size="10.8" font-weight="500">Status</text>
+  <text x="350" y="1948" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="460" y="174" width="294" height="260" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="460" y="174" width="294" height="30" rx="9" fill="#DC2626"/>
+  <rect x="460" y="195" width="294" height="9" fill="#DC2626"/>
+  <text x="472" y="194" fill="#FFFFFF" font-size="12.5" font-weight="800">Vehicles</text>
+  <text x="744" y="193" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">11 cols</text>
+  <rect x="468" y="210" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="479" y="220" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="496" y="220" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="744" y="220" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="462" y="227" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="468" y="230" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="479" y="240" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="496" y="240" fill="#0F172A" font-size="10.8" font-weight="700">OwnerId</text>
+  <text x="744" y="240" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="496" y="260" fill="#0F172A" font-size="10.8" font-weight="500">Color</text>
+  <text x="744" y="260" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="462" y="267" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="280" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="744" y="280" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="496" y="300" fill="#0F172A" font-size="10.8" font-weight="500">Fuel</text>
+  <text x="744" y="300" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="462" y="307" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="320" fill="#0F172A" font-size="10.8" font-weight="500">IsPrimary</text>
+  <text x="744" y="320" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="496" y="340" fill="#0F172A" font-size="10.8" font-weight="500">Make</text>
+  <text x="744" y="340" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="462" y="347" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="360" fill="#0F172A" font-size="10.8" font-weight="500">Model</text>
+  <text x="744" y="360" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="496" y="380" fill="#475569" font-size="10.8" font-weight="500">PhotoFileId</text>
+  <text x="744" y="380" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="462" y="387" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="400" fill="#0F172A" font-size="10.8" font-weight="500">Plate</text>
+  <text x="744" y="400" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(20)</text>
+  <text x="496" y="420" fill="#0F172A" font-size="10.8" font-weight="500">Year</text>
+  <text x="744" y="420" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="460" y="452" width="294" height="100" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="460" y="452" width="294" height="30" rx="9" fill="#DC2626"/>
+  <rect x="460" y="473" width="294" height="9" fill="#DC2626"/>
+  <text x="472" y="472" fill="#FFFFFF" font-size="12.5" font-weight="800">VehicleMakes</text>
+  <text x="744" y="471" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">3 cols</text>
+  <rect x="468" y="488" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="479" y="498" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="496" y="498" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="744" y="498" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="462" y="505" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="518" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="744" y="518" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="496" y="538" fill="#0F172A" font-size="10.8" font-weight="500">Name</text>
+  <text x="744" y="538" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="460" y="570" width="294" height="120" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="460" y="570" width="294" height="30" rx="9" fill="#DC2626"/>
+  <rect x="460" y="591" width="294" height="9" fill="#DC2626"/>
+  <text x="472" y="590" fill="#FFFFFF" font-size="12.5" font-weight="800">VehicleModels</text>
+  <text x="744" y="589" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">4 cols</text>
+  <rect x="468" y="606" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="479" y="616" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="496" y="616" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="744" y="616" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="462" y="623" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="468" y="626" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="479" y="636" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="496" y="636" fill="#0F172A" font-size="10.8" font-weight="700">MakeId</text>
+  <text x="744" y="636" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="496" y="656" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="744" y="656" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="462" y="663" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="676" fill="#0F172A" font-size="10.8" font-weight="500">Name</text>
+  <text x="744" y="676" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="460" y="708" width="294" height="180" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="460" y="708" width="294" height="30" rx="9" fill="#DC2626"/>
+  <rect x="460" y="729" width="294" height="9" fill="#DC2626"/>
+  <text x="472" y="728" fill="#FFFFFF" font-size="12.5" font-weight="800">ServiceTypes</text>
+  <text x="744" y="727" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">7 cols</text>
+  <rect x="468" y="744" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="479" y="754" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="496" y="754" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="744" y="754" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="462" y="761" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="774" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="744" y="774" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="496" y="794" fill="#0F172A" font-size="10.8" font-weight="500">Key</text>
+  <text x="744" y="794" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+  <rect x="462" y="801" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="814" fill="#0F172A" font-size="10.8" font-weight="500">Kind</text>
+  <text x="744" y="814" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="496" y="834" fill="#0F172A" font-size="10.8" font-weight="500">NameAr</text>
+  <text x="744" y="834" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="462" y="841" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="854" fill="#0F172A" font-size="10.8" font-weight="500">NameEn</text>
+  <text x="744" y="854" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="496" y="874" fill="#0F172A" font-size="10.8" font-weight="500">SortOrder</text>
+  <text x="744" y="874" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="460" y="906" width="294" height="240" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="460" y="906" width="294" height="30" rx="9" fill="#DC2626"/>
+  <rect x="460" y="927" width="294" height="9" fill="#DC2626"/>
+  <text x="472" y="926" fill="#FFFFFF" font-size="12.5" font-weight="800">FollowUpQuestions</text>
+  <text x="744" y="925" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">10 cols</text>
+  <rect x="468" y="942" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="479" y="952" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="496" y="952" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="744" y="952" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="462" y="959" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="468" y="962" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="479" y="972" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="496" y="972" fill="#0F172A" font-size="10.8" font-weight="700">ServiceTypeId</text>
+  <text x="744" y="972" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="496" y="992" fill="#0F172A" font-size="10.8" font-weight="500">AnswerType</text>
+  <text x="744" y="992" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="462" y="999" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="1012" fill="#475569" font-size="10.8" font-weight="500">ChoicesJson</text>
+  <text x="744" y="1012" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="496" y="1032" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="744" y="1032" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="462" y="1039" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="1052" fill="#0F172A" font-size="10.8" font-weight="500">EscalatesToP0WhenYes</text>
+  <text x="744" y="1052" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="496" y="1072" fill="#0F172A" font-size="10.8" font-weight="500">Key</text>
+  <text x="744" y="1072" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="462" y="1079" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="1092" fill="#0F172A" font-size="10.8" font-weight="500">QuestionAr</text>
+  <text x="744" y="1092" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="496" y="1112" fill="#0F172A" font-size="10.8" font-weight="500">QuestionEn</text>
+  <text x="744" y="1112" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="462" y="1119" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="1132" fill="#0F172A" font-size="10.8" font-weight="500">SortOrder</text>
+  <text x="744" y="1132" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="460" y="1164" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="460" y="1164" width="294" height="30" rx="9" fill="#DC2626"/>
+  <rect x="460" y="1185" width="294" height="9" fill="#DC2626"/>
+  <text x="472" y="1184" fill="#FFFFFF" font-size="12.5" font-weight="800">ServiceRequests</text>
+  <text x="744" y="1183" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">35 cols</text>
+  <rect x="468" y="1200" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="479" y="1210" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="496" y="1210" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="744" y="1210" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="462" y="1217" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="468" y="1220" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="479" y="1230" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="496" y="1230" fill="#475569" font-size="10.8" font-weight="700">AssignedProviderId</text>
+  <text x="744" y="1230" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="468" y="1240" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="479" y="1250" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="496" y="1250" fill="#0F172A" font-size="10.8" font-weight="700">CustomerId</text>
+  <text x="744" y="1250" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="462" y="1257" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="468" y="1260" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="479" y="1270" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="496" y="1270" fill="#475569" font-size="10.8" font-weight="700">VehicleId</text>
+  <text x="744" y="1270" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <text x="496" y="1290" fill="#475569" font-size="10.8" font-weight="500">AcceptedAt</text>
+  <text x="744" y="1290" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <rect x="462" y="1297" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="1310" fill="#475569" font-size="10.8" font-weight="500">AnswersJson</text>
+  <text x="744" y="1310" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="496" y="1330" fill="#475569" font-size="10.8" font-weight="500">CancellationReason</text>
+  <text x="744" y="1330" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="462" y="1337" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="1350" fill="#0F172A" font-size="10.8" font-weight="500">Code</text>
+  <text x="744" y="1350" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+  <text x="496" y="1370" fill="#475569" font-size="10.8" font-weight="500">CompletedAt</text>
+  <text x="744" y="1370" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <rect x="462" y="1377" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="1390" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="744" y="1390" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="496" y="1410" fill="#0F172A" font-size="10.8" font-weight="500">CustomerCashConfirmed</text>
+  <text x="744" y="1410" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="496" y="1430" fill="#64748B" font-size="10" font-style="italic">+ 23 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="460" y="1462" width="294" height="180" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="460" y="1462" width="294" height="30" rx="9" fill="#DC2626"/>
+  <rect x="460" y="1483" width="294" height="9" fill="#DC2626"/>
+  <text x="472" y="1482" fill="#FFFFFF" font-size="12.5" font-weight="800">RequestEvents</text>
+  <text x="744" y="1481" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">7 cols</text>
+  <rect x="468" y="1498" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="479" y="1508" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="496" y="1508" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="744" y="1508" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="462" y="1515" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="468" y="1518" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="479" y="1528" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="496" y="1528" fill="#0F172A" font-size="10.8" font-weight="700">RequestId</text>
+  <text x="744" y="1528" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="496" y="1548" fill="#475569" font-size="10.8" font-weight="500">ActorId</text>
+  <text x="744" y="1548" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="462" y="1555" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="1568" fill="#0F172A" font-size="10.8" font-weight="500">At</text>
+  <text x="744" y="1568" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="496" y="1588" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="744" y="1588" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="462" y="1595" width="290" height="20" fill="#F8FAFC"/>
+  <text x="496" y="1608" fill="#475569" font-size="10.8" font-weight="500">Note</text>
+  <text x="744" y="1608" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="496" y="1628" fill="#0F172A" font-size="10.8" font-weight="500">Status</text>
+  <text x="744" y="1628" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="854" y="174" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="854" y="174" width="294" height="30" rx="9" fill="#B91C1C"/>
+  <rect x="854" y="195" width="294" height="9" fill="#B91C1C"/>
+  <text x="866" y="194" fill="#FFFFFF" font-size="12.5" font-weight="800">Offers</text>
+  <text x="1138" y="193" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">14 cols</text>
+  <rect x="862" y="210" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="873" y="220" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="890" y="220" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1138" y="220" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="856" y="227" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="862" y="230" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="873" y="240" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="890" y="240" fill="#0F172A" font-size="10.8" font-weight="700">ProviderId</text>
+  <text x="1138" y="240" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="862" y="250" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="873" y="260" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="890" y="260" fill="#0F172A" font-size="10.8" font-weight="700">RequestId</text>
+  <text x="1138" y="260" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="856" y="267" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="280" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1138" y="280" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="890" y="300" fill="#0F172A" font-size="10.8" font-weight="500">CustomerSelected</text>
+  <text x="1138" y="300" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <rect x="856" y="307" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="320" fill="#475569" font-size="10.8" font-weight="500">DeclineReason</text>
+  <text x="1138" y="320" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="890" y="340" fill="#0F172A" font-size="10.8" font-weight="500">DistanceKm</text>
+  <text x="1138" y="340" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float</text>
+  <rect x="856" y="347" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="360" fill="#0F172A" font-size="10.8" font-weight="500">EtaMinutes</text>
+  <text x="1138" y="360" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int</text>
+  <text x="890" y="380" fill="#0F172A" font-size="10.8" font-weight="500">ExpiresAt</text>
+  <text x="1138" y="380" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="856" y="387" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="400" fill="#0F172A" font-size="10.8" font-weight="500">IsP0</text>
+  <text x="1138" y="400" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="890" y="420" fill="#0F172A" font-size="10.8" font-weight="500">PriceMinor</text>
+  <text x="1138" y="420" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="890" y="440" fill="#64748B" font-size="10" font-style="italic">+ 2 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="854" y="472" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="854" y="472" width="294" height="30" rx="9" fill="#B91C1C"/>
+  <rect x="854" y="493" width="294" height="9" fill="#B91C1C"/>
+  <text x="866" y="492" fill="#FFFFFF" font-size="12.5" font-weight="800">Quotes</text>
+  <text x="1138" y="491" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">13 cols</text>
+  <rect x="862" y="508" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="873" y="518" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="890" y="518" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1138" y="518" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="856" y="525" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="862" y="528" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="873" y="538" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="890" y="538" fill="#0F172A" font-size="10.8" font-weight="700">RequestId</text>
+  <text x="1138" y="538" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="890" y="558" fill="#0F172A" font-size="10.8" font-weight="500">CalloutMinor</text>
+  <text x="1138" y="558" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <rect x="856" y="565" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="578" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1138" y="578" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="890" y="598" fill="#475569" font-size="10.8" font-weight="500">CreatedBy</text>
+  <text x="1138" y="598" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="856" y="605" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="618" fill="#475569" font-size="10.8" font-weight="500">Diagnosis</text>
+  <text x="1138" y="618" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="890" y="638" fill="#0F172A" font-size="10.8" font-weight="500">LaborMinor</text>
+  <text x="1138" y="638" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <rect x="856" y="645" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="658" fill="#0F172A" font-size="10.8" font-weight="500">PartsMinor</text>
+  <text x="1138" y="658" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="890" y="678" fill="#0F172A" font-size="10.8" font-weight="500">ProviderNetMinor</text>
+  <text x="1138" y="678" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <rect x="856" y="685" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="698" fill="#0F172A" font-size="10.8" font-weight="500">ServiceFeeMinor</text>
+  <text x="1138" y="698" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="890" y="718" fill="#0F172A" font-size="10.8" font-weight="500">Status</text>
+  <text x="1138" y="718" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="890" y="738" fill="#64748B" font-size="10" font-style="italic">+ 2 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="854" y="770" width="294" height="160" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="854" y="770" width="294" height="30" rx="9" fill="#B91C1C"/>
+  <rect x="854" y="791" width="294" height="9" fill="#B91C1C"/>
+  <text x="866" y="790" fill="#FFFFFF" font-size="12.5" font-weight="800">QuoteLines</text>
+  <text x="1138" y="789" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">6 cols</text>
+  <rect x="862" y="806" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="873" y="816" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="890" y="816" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1138" y="816" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="856" y="823" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="862" y="826" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="873" y="836" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="890" y="836" fill="#0F172A" font-size="10.8" font-weight="700">QuoteId</text>
+  <text x="1138" y="836" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="890" y="856" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1138" y="856" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="856" y="863" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="876" fill="#0F172A" font-size="10.8" font-weight="500">Name</text>
+  <text x="1138" y="876" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="890" y="896" fill="#0F172A" font-size="10.8" font-weight="500">Quantity</text>
+  <text x="1138" y="896" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int</text>
+  <rect x="856" y="903" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="916" fill="#0F172A" font-size="10.8" font-weight="500">UnitPriceMinor</text>
+  <text x="1138" y="916" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="854" y="948" width="294" height="160" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="854" y="948" width="294" height="30" rx="9" fill="#B91C1C"/>
+  <rect x="854" y="969" width="294" height="9" fill="#B91C1C"/>
+  <text x="866" y="968" fill="#FFFFFF" font-size="12.5" font-weight="800">Disputes</text>
+  <text x="1138" y="967" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">6 cols</text>
+  <rect x="862" y="984" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="873" y="994" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="890" y="994" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1138" y="994" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="856" y="1001" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="862" y="1004" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="873" y="1014" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="890" y="1014" fill="#0F172A" font-size="10.8" font-weight="700">RequestId</text>
+  <text x="1138" y="1014" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="890" y="1034" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1138" y="1034" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="856" y="1041" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="1054" fill="#475569" font-size="10.8" font-weight="500">ProposedResolution</text>
+  <text x="1138" y="1054" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="890" y="1074" fill="#0F172A" font-size="10.8" font-weight="500">Reason</text>
+  <text x="1138" y="1074" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="856" y="1081" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="1094" fill="#0F172A" font-size="10.8" font-weight="500">Resolved</text>
+  <text x="1138" y="1094" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="854" y="1126" width="294" height="120" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="854" y="1126" width="294" height="30" rx="9" fill="#B91C1C"/>
+  <rect x="854" y="1147" width="294" height="9" fill="#B91C1C"/>
+  <text x="866" y="1146" fill="#FFFFFF" font-size="12.5" font-weight="800">RequestPhotos</text>
+  <text x="1138" y="1145" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">4 cols</text>
+  <rect x="862" y="1162" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="873" y="1172" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="890" y="1172" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1138" y="1172" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="856" y="1179" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="862" y="1182" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="873" y="1192" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="890" y="1192" fill="#0F172A" font-size="10.8" font-weight="700">FileId</text>
+  <text x="1138" y="1192" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="862" y="1202" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="873" y="1212" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="890" y="1212" fill="#0F172A" font-size="10.8" font-weight="700">RequestId</text>
+  <text x="1138" y="1212" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="856" y="1219" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="1232" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1138" y="1232" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="854" y="1264" width="294" height="200" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="854" y="1264" width="294" height="30" rx="9" fill="#B91C1C"/>
+  <rect x="854" y="1285" width="294" height="9" fill="#B91C1C"/>
+  <text x="866" y="1284" fill="#FFFFFF" font-size="12.5" font-weight="800">UploadedFiles</text>
+  <text x="1138" y="1283" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">8 cols</text>
+  <rect x="862" y="1300" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="873" y="1310" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="890" y="1310" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1138" y="1310" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="856" y="1317" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="1330" fill="#0F172A" font-size="10.8" font-weight="500">ContentType</text>
+  <text x="1138" y="1330" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="890" y="1350" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1138" y="1350" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="856" y="1357" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="1370" fill="#0F172A" font-size="10.8" font-weight="500">FileName</text>
+  <text x="1138" y="1370" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="890" y="1390" fill="#475569" font-size="10.8" font-weight="500">OwnerId</text>
+  <text x="1138" y="1390" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="856" y="1397" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="1410" fill="#0F172A" font-size="10.8" font-weight="500">Purpose</text>
+  <text x="1138" y="1410" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="890" y="1430" fill="#0F172A" font-size="10.8" font-weight="500">SizeBytes</text>
+  <text x="1138" y="1430" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <rect x="856" y="1437" width="290" height="20" fill="#F8FAFC"/>
+  <text x="890" y="1450" fill="#0F172A" font-size="10.8" font-weight="500">StoredName</text>
+  <text x="1138" y="1450" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1248" y="174" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1248" y="174" width="294" height="30" rx="9" fill="#0F766E"/>
+  <rect x="1248" y="195" width="294" height="9" fill="#0F766E"/>
+  <text x="1260" y="194" fill="#FFFFFF" font-size="12.5" font-weight="800">ServiceCenters</text>
+  <text x="1532" y="193" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">14 cols</text>
+  <rect x="1256" y="210" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1267" y="220" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1284" y="220" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1532" y="220" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1250" y="227" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1256" y="230" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="240" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="240" fill="#0F172A" font-size="10.8" font-weight="700">OwnerId</text>
+  <text x="1532" y="240" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1284" y="260" fill="#0F172A" font-size="10.8" font-weight="500">Address</text>
+  <text x="1532" y="260" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="1250" y="267" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="280" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1532" y="280" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="1284" y="300" fill="#475569" font-size="10.8" font-weight="500">Description</text>
+  <text x="1532" y="300" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="1250" y="307" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="320" fill="#475569" font-size="10.8" font-weight="500">Latitude</text>
+  <text x="1532" y="320" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float?</text>
+  <text x="1284" y="340" fill="#475569" font-size="10.8" font-weight="500">LogoFileId</text>
+  <text x="1532" y="340" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="1250" y="347" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="360" fill="#475569" font-size="10.8" font-weight="500">Longitude</text>
+  <text x="1532" y="360" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float?</text>
+  <text x="1284" y="380" fill="#0F172A" font-size="10.8" font-weight="500">Name</text>
+  <text x="1532" y="380" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(160)</text>
+  <rect x="1250" y="387" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="400" fill="#0F172A" font-size="10.8" font-weight="500">Phone</text>
+  <text x="1532" y="400" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="1284" y="420" fill="#475569" font-size="10.8" font-weight="500">PhotoFileId</text>
+  <text x="1532" y="420" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1284" y="440" fill="#64748B" font-size="10" font-style="italic">+ 3 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1248" y="472" width="294" height="200" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1248" y="472" width="294" height="30" rx="9" fill="#0F766E"/>
+  <rect x="1248" y="493" width="294" height="9" fill="#0F766E"/>
+  <text x="1260" y="492" fill="#FFFFFF" font-size="12.5" font-weight="800">CenterServices</text>
+  <text x="1532" y="491" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">8 cols</text>
+  <rect x="1256" y="508" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1267" y="518" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1284" y="518" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1532" y="518" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1250" y="525" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1256" y="528" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="538" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="538" fill="#0F172A" font-size="10.8" font-weight="700">CenterId</text>
+  <text x="1532" y="538" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1284" y="558" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1532" y="558" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="1250" y="565" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="578" fill="#475569" font-size="10.8" font-weight="500">Description</text>
+  <text x="1532" y="578" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1284" y="598" fill="#0F172A" font-size="10.8" font-weight="500">DurationMinutes</text>
+  <text x="1532" y="598" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int</text>
+  <rect x="1250" y="605" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="618" fill="#0F172A" font-size="10.8" font-weight="500">IsActive</text>
+  <text x="1532" y="618" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="1284" y="638" fill="#0F172A" font-size="10.8" font-weight="500">Name</text>
+  <text x="1532" y="638" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="1250" y="645" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="658" fill="#0F172A" font-size="10.8" font-weight="500">PriceMinor</text>
+  <text x="1532" y="658" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1248" y="690" width="294" height="200" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1248" y="690" width="294" height="30" rx="9" fill="#0F766E"/>
+  <rect x="1248" y="711" width="294" height="9" fill="#0F766E"/>
+  <text x="1260" y="710" fill="#FFFFFF" font-size="12.5" font-weight="800">WorkingHours</text>
+  <text x="1532" y="709" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">8 cols</text>
+  <rect x="1256" y="726" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1267" y="736" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1284" y="736" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1532" y="736" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1250" y="743" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1256" y="746" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="756" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="756" fill="#0F172A" font-size="10.8" font-weight="700">CenterId</text>
+  <text x="1532" y="756" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1284" y="776" fill="#0F172A" font-size="10.8" font-weight="500">CloseTime</text>
+  <text x="1532" y="776" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">time</text>
+  <rect x="1250" y="783" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="796" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1532" y="796" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="1284" y="816" fill="#0F172A" font-size="10.8" font-weight="500">DayOfWeek</text>
+  <text x="1532" y="816" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int</text>
+  <rect x="1250" y="823" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="836" fill="#0F172A" font-size="10.8" font-weight="500">IsClosed</text>
+  <text x="1532" y="836" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="1284" y="856" fill="#0F172A" font-size="10.8" font-weight="500">IsSpecial</text>
+  <text x="1532" y="856" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <rect x="1250" y="863" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="876" fill="#0F172A" font-size="10.8" font-weight="500">OpenTime</text>
+  <text x="1532" y="876" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">time</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1248" y="908" width="294" height="140" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1248" y="908" width="294" height="30" rx="9" fill="#0F766E"/>
+  <rect x="1248" y="929" width="294" height="9" fill="#0F766E"/>
+  <text x="1260" y="928" fill="#FFFFFF" font-size="12.5" font-weight="800">Bays</text>
+  <text x="1532" y="927" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">5 cols</text>
+  <rect x="1256" y="944" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1267" y="954" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1284" y="954" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1532" y="954" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1250" y="961" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1256" y="964" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="974" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="974" fill="#0F172A" font-size="10.8" font-weight="700">CenterId</text>
+  <text x="1532" y="974" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1284" y="994" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1532" y="994" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="1250" y="1001" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="1014" fill="#0F172A" font-size="10.8" font-weight="500">IsActive</text>
+  <text x="1532" y="1014" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="1284" y="1034" fill="#0F172A" font-size="10.8" font-weight="500">Name</text>
+  <text x="1532" y="1034" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1248" y="1066" width="294" height="160" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1248" y="1066" width="294" height="30" rx="9" fill="#0F766E"/>
+  <rect x="1248" y="1087" width="294" height="9" fill="#0F766E"/>
+  <text x="1260" y="1086" fill="#FFFFFF" font-size="12.5" font-weight="800">Technicians</text>
+  <text x="1532" y="1085" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">6 cols</text>
+  <rect x="1256" y="1102" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1267" y="1112" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1284" y="1112" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1532" y="1112" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1250" y="1119" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1256" y="1122" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="1132" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="1132" fill="#0F172A" font-size="10.8" font-weight="700">CenterId</text>
+  <text x="1532" y="1132" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1284" y="1152" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1532" y="1152" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="1250" y="1159" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="1172" fill="#0F172A" font-size="10.8" font-weight="500">IsActive</text>
+  <text x="1532" y="1172" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="1284" y="1192" fill="#0F172A" font-size="10.8" font-weight="500">Name</text>
+  <text x="1532" y="1192" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="1250" y="1199" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="1212" fill="#0F172A" font-size="10.8" font-weight="500">Phone</text>
+  <text x="1532" y="1212" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1248" y="1244" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1248" y="1244" width="294" height="30" rx="9" fill="#0F766E"/>
+  <rect x="1248" y="1265" width="294" height="9" fill="#0F766E"/>
+  <text x="1260" y="1264" fill="#FFFFFF" font-size="12.5" font-weight="800">Bookings</text>
+  <text x="1532" y="1263" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">18 cols</text>
+  <rect x="1256" y="1280" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1267" y="1290" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1284" y="1290" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1532" y="1290" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1250" y="1297" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1256" y="1300" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="1310" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="1310" fill="#0F172A" font-size="10.8" font-weight="700">CenterId</text>
+  <text x="1532" y="1310" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1256" y="1320" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="1330" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="1330" fill="#0F172A" font-size="10.8" font-weight="700">CustomerId</text>
+  <text x="1532" y="1330" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1250" y="1337" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1256" y="1340" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="1350" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="1350" fill="#0F172A" font-size="10.8" font-weight="700">ServiceId</text>
+  <text x="1532" y="1350" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1256" y="1360" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="1370" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="1370" fill="#475569" font-size="10.8" font-weight="700">VehicleId</text>
+  <text x="1532" y="1370" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="1250" y="1377" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="1390" fill="#475569" font-size="10.8" font-weight="500">CancelReason</text>
+  <text x="1532" y="1390" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1284" y="1410" fill="#475569" font-size="10.8" font-weight="500">CheckedInAt</text>
+  <text x="1532" y="1410" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <rect x="1250" y="1417" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="1430" fill="#0F172A" font-size="10.8" font-weight="500">Code</text>
+  <text x="1532" y="1430" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+  <text x="1284" y="1450" fill="#475569" font-size="10.8" font-weight="500">CompletedAt</text>
+  <text x="1532" y="1450" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <rect x="1250" y="1457" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="1470" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1532" y="1470" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="1284" y="1490" fill="#475569" font-size="10.8" font-weight="500">Note</text>
+  <text x="1532" y="1490" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1284" y="1510" fill="#64748B" font-size="10" font-style="italic">+ 6 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1248" y="1542" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1248" y="1542" width="294" height="30" rx="9" fill="#0F766E"/>
+  <rect x="1248" y="1563" width="294" height="9" fill="#0F766E"/>
+  <text x="1260" y="1562" fill="#FFFFFF" font-size="12.5" font-weight="800">WorkOrders</text>
+  <text x="1532" y="1561" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">13 cols</text>
+  <rect x="1256" y="1578" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1267" y="1588" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1284" y="1588" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1532" y="1588" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1250" y="1595" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1256" y="1598" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="1608" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="1608" fill="#475569" font-size="10.8" font-weight="700">BayId</text>
+  <text x="1532" y="1608" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="1256" y="1618" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="1628" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="1628" fill="#0F172A" font-size="10.8" font-weight="700">BookingId</text>
+  <text x="1532" y="1628" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1250" y="1635" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1256" y="1638" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="1648" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="1648" fill="#0F172A" font-size="10.8" font-weight="700">CenterId</text>
+  <text x="1532" y="1648" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1256" y="1658" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1267" y="1668" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1284" y="1668" fill="#475569" font-size="10.8" font-weight="700">TechnicianId</text>
+  <text x="1532" y="1668" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="1250" y="1675" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="1688" fill="#475569" font-size="10.8" font-weight="500">ChecklistJson</text>
+  <text x="1532" y="1688" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1284" y="1708" fill="#0F172A" font-size="10.8" font-weight="500">Code</text>
+  <text x="1532" y="1708" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+  <rect x="1250" y="1715" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="1728" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1532" y="1728" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="1284" y="1748" fill="#475569" font-size="10.8" font-weight="500">Notes</text>
+  <text x="1532" y="1748" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="1250" y="1755" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1284" y="1768" fill="#475569" font-size="10.8" font-weight="500">ReadyAt</text>
+  <text x="1532" y="1768" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <text x="1284" y="1788" fill="#475569" font-size="10.8" font-weight="500">StartedAt</text>
+  <text x="1532" y="1788" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <text x="1284" y="1808" fill="#64748B" font-size="10" font-style="italic">+ 2 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1642" y="174" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1642" y="174" width="294" height="30" rx="9" fill="#B45309"/>
+  <rect x="1642" y="195" width="294" height="9" fill="#B45309"/>
+  <text x="1654" y="194" fill="#FFFFFF" font-size="12.5" font-weight="800">Invoices</text>
+  <text x="1926" y="193" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">14 cols</text>
+  <rect x="1650" y="210" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1661" y="220" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1678" y="220" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1926" y="220" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1644" y="227" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1650" y="230" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="240" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="240" fill="#475569" font-size="10.8" font-weight="700">BookingId</text>
+  <text x="1926" y="240" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="1650" y="250" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="260" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="260" fill="#475569" font-size="10.8" font-weight="700">RequestId</text>
+  <text x="1926" y="260" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="1644" y="267" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="280" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1926" y="280" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="1678" y="300" fill="#0F172A" font-size="10.8" font-weight="500">CustomerCashConfirmed</text>
+  <text x="1926" y="300" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <rect x="1644" y="307" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="320" fill="#0F172A" font-size="10.8" font-weight="500">CustomerId</text>
+  <text x="1926" y="320" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1678" y="340" fill="#0F172A" font-size="10.8" font-weight="500">IssuedAt</text>
+  <text x="1926" y="340" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="1644" y="347" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="360" fill="#475569" font-size="10.8" font-weight="500">LinesJson</text>
+  <text x="1926" y="360" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1678" y="380" fill="#475569" font-size="10.8" font-weight="500">Method</text>
+  <text x="1926" y="380" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="1644" y="387" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="400" fill="#0F172A" font-size="10.8" font-weight="500">Number</text>
+  <text x="1926" y="400" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+  <text x="1678" y="420" fill="#0F172A" font-size="10.8" font-weight="500">ServiceFeeMinor</text>
+  <text x="1926" y="420" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="1678" y="440" fill="#64748B" font-size="10" font-style="italic">+ 3 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1642" y="472" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1642" y="472" width="294" height="30" rx="9" fill="#B45309"/>
+  <rect x="1642" y="493" width="294" height="9" fill="#B45309"/>
+  <text x="1654" y="492" fill="#FFFFFF" font-size="12.5" font-weight="800">Payments</text>
+  <text x="1926" y="491" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">13 cols</text>
+  <rect x="1650" y="508" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1661" y="518" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1678" y="518" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1926" y="518" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1644" y="525" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1650" y="528" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="538" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="538" fill="#475569" font-size="10.8" font-weight="700">BookingId</text>
+  <text x="1926" y="538" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="1650" y="548" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="558" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="558" fill="#475569" font-size="10.8" font-weight="700">RequestId</text>
+  <text x="1926" y="558" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="1644" y="565" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="578" fill="#0F172A" font-size="10.8" font-weight="500">AmountMinor</text>
+  <text x="1926" y="578" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="1678" y="598" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1926" y="598" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="1644" y="605" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="618" fill="#475569" font-size="10.8" font-weight="500">FailureReason</text>
+  <text x="1926" y="618" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1678" y="638" fill="#475569" font-size="10.8" font-weight="500">GatewayTransactionId</text>
+  <text x="1926" y="638" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="1644" y="645" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="658" fill="#475569" font-size="10.8" font-weight="500">IdempotencyKey</text>
+  <text x="1926" y="658" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)?</text>
+  <text x="1678" y="678" fill="#0F172A" font-size="10.8" font-weight="500">Method</text>
+  <text x="1926" y="678" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="1644" y="685" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="698" fill="#475569" font-size="10.8" font-weight="500">MethodReference</text>
+  <text x="1926" y="698" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1678" y="718" fill="#0F172A" font-size="10.8" font-weight="500">PayerId</text>
+  <text x="1926" y="718" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1678" y="738" fill="#64748B" font-size="10" font-style="italic">+ 2 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1642" y="770" width="294" height="260" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1642" y="770" width="294" height="30" rx="9" fill="#B45309"/>
+  <rect x="1642" y="791" width="294" height="9" fill="#B45309"/>
+  <text x="1654" y="790" fill="#FFFFFF" font-size="12.5" font-weight="800">PaymentMethods</text>
+  <text x="1926" y="789" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">11 cols</text>
+  <rect x="1650" y="806" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1661" y="816" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1678" y="816" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1926" y="816" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1644" y="823" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1650" y="826" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="836" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="836" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="1926" y="836" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1678" y="856" fill="#475569" font-size="10.8" font-weight="500">Brand</text>
+  <text x="1926" y="856" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="1644" y="863" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="876" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1926" y="876" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="1678" y="896" fill="#475569" font-size="10.8" font-weight="500">ExpMonth</text>
+  <text x="1926" y="896" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int?</text>
+  <rect x="1644" y="903" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="916" fill="#475569" font-size="10.8" font-weight="500">ExpYear</text>
+  <text x="1926" y="916" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">int?</text>
+  <text x="1678" y="936" fill="#0F172A" font-size="10.8" font-weight="500">IsDefault</text>
+  <text x="1926" y="936" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <rect x="1644" y="943" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="956" fill="#475569" font-size="10.8" font-weight="500">Label</text>
+  <text x="1926" y="956" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1678" y="976" fill="#475569" font-size="10.8" font-weight="500">Last4</text>
+  <text x="1926" y="976" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="1644" y="983" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="996" fill="#475569" font-size="10.8" font-weight="500">Token</text>
+  <text x="1926" y="996" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1678" y="1016" fill="#0F172A" font-size="10.8" font-weight="500">Type</text>
+  <text x="1926" y="1016" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1642" y="1048" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1642" y="1048" width="294" height="30" rx="9" fill="#B45309"/>
+  <rect x="1642" y="1069" width="294" height="9" fill="#B45309"/>
+  <text x="1654" y="1068" fill="#FFFFFF" font-size="12.5" font-weight="800">PaymentReviews</text>
+  <text x="1926" y="1067" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">13 cols</text>
+  <rect x="1650" y="1084" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1661" y="1094" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1678" y="1094" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1926" y="1094" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1644" y="1101" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1650" y="1104" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="1114" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="1114" fill="#475569" font-size="10.8" font-weight="700">DisputeId</text>
+  <text x="1926" y="1114" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="1650" y="1124" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="1134" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="1134" fill="#475569" font-size="10.8" font-weight="700">PaymentId</text>
+  <text x="1926" y="1134" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="1644" y="1141" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="1154" fill="#475569" font-size="10.8" font-weight="500">AdjustedMinor</text>
+  <text x="1926" y="1154" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint?</text>
+  <text x="1678" y="1174" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1926" y="1174" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="1644" y="1181" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="1194" fill="#0F172A" font-size="10.8" font-weight="500">CustomerConfirmedMinor</text>
+  <text x="1926" y="1194" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="1678" y="1214" fill="#475569" font-size="10.8" font-weight="500">Note</text>
+  <text x="1926" y="1214" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="1644" y="1221" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="1234" fill="#0F172A" font-size="10.8" font-weight="500">ProviderCollectedMinor</text>
+  <text x="1926" y="1234" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="1678" y="1254" fill="#0F172A" font-size="10.8" font-weight="500">RecordedMinor</text>
+  <text x="1926" y="1254" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <rect x="1644" y="1261" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="1274" fill="#0F172A" font-size="10.8" font-weight="500">RequestId</text>
+  <text x="1926" y="1274" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1678" y="1294" fill="#475569" font-size="10.8" font-weight="500">ReviewedAt</text>
+  <text x="1926" y="1294" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <text x="1678" y="1314" fill="#64748B" font-size="10" font-style="italic">+ 2 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1642" y="1346" width="294" height="100" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1642" y="1346" width="294" height="30" rx="9" fill="#B45309"/>
+  <rect x="1642" y="1367" width="294" height="9" fill="#B45309"/>
+  <text x="1654" y="1366" fill="#FFFFFF" font-size="12.5" font-weight="800">Wallets</text>
+  <text x="1926" y="1365" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">4 cols</text>
+  <rect x="1650" y="1382" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1661" y="1392" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1678" y="1392" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1926" y="1392" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1644" y="1399" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1650" y="1402" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="1412" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="1412" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="1926" y="1412" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1678" y="1432" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1926" y="1432" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1642" y="1464" width="294" height="200" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1642" y="1464" width="294" height="30" rx="9" fill="#B45309"/>
+  <rect x="1642" y="1485" width="294" height="9" fill="#B45309"/>
+  <text x="1654" y="1484" fill="#FFFFFF" font-size="12.5" font-weight="800">WalletEntries</text>
+  <text x="1926" y="1483" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">8 cols</text>
+  <rect x="1650" y="1500" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1661" y="1510" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1678" y="1510" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1926" y="1510" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1644" y="1517" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1650" y="1520" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="1530" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="1530" fill="#475569" font-size="10.8" font-weight="700">UserId</text>
+  <text x="1926" y="1530" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="1650" y="1540" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="1550" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="1550" fill="#0F172A" font-size="10.8" font-weight="700">WalletId</text>
+  <text x="1926" y="1550" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1644" y="1557" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="1570" fill="#0F172A" font-size="10.8" font-weight="500">AmountMinor</text>
+  <text x="1926" y="1570" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="1678" y="1590" fill="#0F172A" font-size="10.8" font-weight="500">At</text>
+  <text x="1926" y="1590" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="1644" y="1597" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="1610" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1926" y="1610" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="1678" y="1630" fill="#0F172A" font-size="10.8" font-weight="500">Reference</text>
+  <text x="1926" y="1630" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="1644" y="1637" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="1650" fill="#0F172A" font-size="10.8" font-weight="500">Type</text>
+  <text x="1926" y="1650" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1642" y="1682" width="294" height="220" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1642" y="1682" width="294" height="30" rx="9" fill="#B45309"/>
+  <rect x="1642" y="1703" width="294" height="9" fill="#B45309"/>
+  <text x="1654" y="1702" fill="#FFFFFF" font-size="12.5" font-weight="800">BankAccounts</text>
+  <text x="1926" y="1701" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">9 cols</text>
+  <rect x="1650" y="1718" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1661" y="1728" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1678" y="1728" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1926" y="1728" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1644" y="1735" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1650" y="1738" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="1748" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="1748" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="1926" y="1748" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="1678" y="1768" fill="#0F172A" font-size="10.8" font-weight="500">BankName</text>
+  <text x="1926" y="1768" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="1644" y="1775" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="1788" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1926" y="1788" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="1678" y="1808" fill="#0F172A" font-size="10.8" font-weight="500">HolderName</text>
+  <text x="1926" y="1808" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="1644" y="1815" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="1828" fill="#475569" font-size="10.8" font-weight="500">IbanEncrypted</text>
+  <text x="1926" y="1828" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="1678" y="1848" fill="#0F172A" font-size="10.8" font-weight="500">IbanLast4</text>
+  <text x="1926" y="1848" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="1644" y="1855" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="1868" fill="#0F172A" font-size="10.8" font-weight="500">IsDefault</text>
+  <text x="1926" y="1868" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="1678" y="1888" fill="#0F172A" font-size="10.8" font-weight="500">IsVerified</text>
+  <text x="1926" y="1888" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="1642" y="1920" width="294" height="260" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1642" y="1920" width="294" height="30" rx="9" fill="#B45309"/>
+  <rect x="1642" y="1941" width="294" height="9" fill="#B45309"/>
+  <text x="1654" y="1940" fill="#FFFFFF" font-size="12.5" font-weight="800">Withdrawals</text>
+  <text x="1926" y="1939" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">11 cols</text>
+  <rect x="1650" y="1956" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="1661" y="1966" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="1678" y="1966" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="1926" y="1966" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1644" y="1973" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="1650" y="1976" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="1986" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="1986" fill="#0F172A" font-size="10.8" font-weight="700">BankAccountId</text>
+  <text x="1926" y="1986" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1650" y="1996" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="1661" y="2006" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="1678" y="2006" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="1926" y="2006" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="1644" y="2013" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="2026" fill="#0F172A" font-size="10.8" font-weight="500">AmountMinor</text>
+  <text x="1926" y="2026" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="1678" y="2046" fill="#0F172A" font-size="10.8" font-weight="500">Code</text>
+  <text x="1926" y="2046" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+  <rect x="1644" y="2053" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="2066" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="1926" y="2066" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="1678" y="2086" fill="#475569" font-size="10.8" font-weight="500">FailureReason</text>
+  <text x="1926" y="2086" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="1644" y="2093" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="2106" fill="#0F172A" font-size="10.8" font-weight="500">FeeMinor</text>
+  <text x="1926" y="2106" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="1678" y="2126" fill="#475569" font-size="10.8" font-weight="500">IdempotencyKey</text>
+  <text x="1926" y="2126" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)?</text>
+  <rect x="1644" y="2133" width="290" height="20" fill="#F8FAFC"/>
+  <text x="1678" y="2146" fill="#0F172A" font-size="10.8" font-weight="500">NetMinor</text>
+  <text x="1926" y="2146" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bigint</text>
+  <text x="1678" y="2166" fill="#0F172A" font-size="10.8" font-weight="500">Status</text>
+  <text x="1926" y="2166" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="2036" y="174" width="294" height="180" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="2036" y="174" width="294" height="30" rx="9" fill="#6D28D9"/>
+  <rect x="2036" y="195" width="294" height="9" fill="#6D28D9"/>
+  <text x="2048" y="194" fill="#FFFFFF" font-size="12.5" font-weight="800">ChatThreads</text>
+  <text x="2320" y="193" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">7 cols</text>
+  <rect x="2044" y="210" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="2055" y="220" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="2072" y="220" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="2320" y="220" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="227" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="2044" y="230" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="2055" y="240" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="2072" y="240" fill="#475569" font-size="10.8" font-weight="700">BookingId</text>
+  <text x="2320" y="240" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="2044" y="250" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="2055" y="260" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="2072" y="260" fill="#475569" font-size="10.8" font-weight="700">RequestId</text>
+  <text x="2320" y="260" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="2038" y="267" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="280" fill="#0F172A" font-size="10.8" font-weight="500">CounterpartId</text>
+  <text x="2320" y="280" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="2072" y="300" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="2320" y="300" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="2038" y="307" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="320" fill="#0F172A" font-size="10.8" font-weight="500">CustomerId</text>
+  <text x="2320" y="320" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="2072" y="340" fill="#0F172A" font-size="10.8" font-weight="500">IsReadOnly</text>
+  <text x="2320" y="340" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="2036" y="372" width="294" height="260" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="2036" y="372" width="294" height="30" rx="9" fill="#6D28D9"/>
+  <rect x="2036" y="393" width="294" height="9" fill="#6D28D9"/>
+  <text x="2048" y="392" fill="#FFFFFF" font-size="12.5" font-weight="800">ChatMessages</text>
+  <text x="2320" y="391" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">11 cols</text>
+  <rect x="2044" y="408" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="2055" y="418" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="2072" y="418" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="2320" y="418" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="425" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="2044" y="428" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="2055" y="438" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="2072" y="438" fill="#0F172A" font-size="10.8" font-weight="700">ThreadId</text>
+  <text x="2320" y="438" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="2072" y="458" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="2320" y="458" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="2038" y="465" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="478" fill="#475569" font-size="10.8" font-weight="500">FileId</text>
+  <text x="2320" y="478" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <text x="2072" y="498" fill="#475569" font-size="10.8" font-weight="500">Latitude</text>
+  <text x="2320" y="498" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float?</text>
+  <rect x="2038" y="505" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="518" fill="#475569" font-size="10.8" font-weight="500">Longitude</text>
+  <text x="2320" y="518" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float?</text>
+  <text x="2072" y="538" fill="#0F172A" font-size="10.8" font-weight="500">MessageType</text>
+  <text x="2320" y="538" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="2038" y="545" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="558" fill="#475569" font-size="10.8" font-weight="500">ReadAt</text>
+  <text x="2320" y="558" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <text x="2072" y="578" fill="#0F172A" font-size="10.8" font-weight="500">SenderId</text>
+  <text x="2320" y="578" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="585" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="598" fill="#0F172A" font-size="10.8" font-weight="500">SentAt</text>
+  <text x="2320" y="598" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="2072" y="618" fill="#475569" font-size="10.8" font-weight="500">Text</text>
+  <text x="2320" y="618" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="2036" y="650" width="294" height="280" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="2036" y="650" width="294" height="30" rx="9" fill="#6D28D9"/>
+  <rect x="2036" y="671" width="294" height="9" fill="#6D28D9"/>
+  <text x="2048" y="670" fill="#FFFFFF" font-size="12.5" font-weight="800">Reviews</text>
+  <text x="2320" y="669" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">14 cols</text>
+  <rect x="2044" y="686" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="2055" y="696" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="2072" y="696" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="2320" y="696" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="703" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="716" fill="#0F172A" font-size="10.8" font-weight="500">AuthorId</text>
+  <text x="2320" y="716" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="2072" y="736" fill="#475569" font-size="10.8" font-weight="500">BookingId</text>
+  <text x="2320" y="736" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="2038" y="743" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="756" fill="#475569" font-size="10.8" font-weight="500">CenterId</text>
+  <text x="2320" y="756" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <text x="2072" y="776" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="2320" y="776" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="2038" y="783" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="796" fill="#475569" font-size="10.8" font-weight="500">CustomerId</text>
+  <text x="2320" y="796" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <text x="2072" y="816" fill="#0F172A" font-size="10.8" font-weight="500">IsHidden</text>
+  <text x="2320" y="816" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <rect x="2038" y="823" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="836" fill="#0F172A" font-size="10.8" font-weight="500">IsReported</text>
+  <text x="2320" y="836" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="2072" y="856" fill="#475569" font-size="10.8" font-weight="500">ProviderId</text>
+  <text x="2320" y="856" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="2038" y="863" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="876" fill="#0F172A" font-size="10.8" font-weight="500">Recommend</text>
+  <text x="2320" y="876" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="2072" y="896" fill="#475569" font-size="10.8" font-weight="500">RequestId</text>
+  <text x="2320" y="896" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <text x="2072" y="916" fill="#64748B" font-size="10" font-style="italic">+ 3 additional domain attributes…</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="2036" y="948" width="294" height="220" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="2036" y="948" width="294" height="30" rx="9" fill="#6D28D9"/>
+  <rect x="2036" y="969" width="294" height="9" fill="#6D28D9"/>
+  <text x="2048" y="968" fill="#FFFFFF" font-size="12.5" font-weight="800">Notifications</text>
+  <text x="2320" y="967" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">9 cols</text>
+  <rect x="2044" y="984" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="2055" y="994" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="2072" y="994" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="2320" y="994" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="1001" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="2044" y="1004" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="2055" y="1014" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="2072" y="1014" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="2320" y="1014" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="2072" y="1034" fill="#0F172A" font-size="10.8" font-weight="500">Body</text>
+  <text x="2320" y="1034" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="2038" y="1041" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1054" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="2320" y="1054" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="2072" y="1074" fill="#475569" font-size="10.8" font-weight="500">DeepLink</text>
+  <text x="2320" y="1074" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="2038" y="1081" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1094" fill="#0F172A" font-size="10.8" font-weight="500">IsRead</text>
+  <text x="2320" y="1094" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="2072" y="1114" fill="#475569" font-size="10.8" font-weight="500">ReadAt</text>
+  <text x="2320" y="1114" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime?</text>
+  <rect x="2038" y="1121" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1134" fill="#0F172A" font-size="10.8" font-weight="500">Title</text>
+  <text x="2320" y="1134" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="2072" y="1154" fill="#0F172A" font-size="10.8" font-weight="500">Type</text>
+  <text x="2320" y="1154" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="2036" y="1186" width="294" height="260" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="2036" y="1186" width="294" height="30" rx="9" fill="#6D28D9"/>
+  <rect x="2036" y="1207" width="294" height="9" fill="#6D28D9"/>
+  <text x="2048" y="1206" fill="#FFFFFF" font-size="12.5" font-weight="800">SupportTickets</text>
+  <text x="2320" y="1205" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">11 cols</text>
+  <rect x="2044" y="1222" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="2055" y="1232" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="2072" y="1232" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="2320" y="1232" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="1239" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="2044" y="1242" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="2055" y="1252" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="2072" y="1252" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="2320" y="1252" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="2072" y="1272" fill="#475569" font-size="10.8" font-weight="500">Amount</text>
+  <text x="2320" y="1272" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">decimal(18,2)?</text>
+  <rect x="2038" y="1279" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1292" fill="#0F172A" font-size="10.8" font-weight="500">Category</text>
+  <text x="2320" y="1292" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="2072" y="1312" fill="#0F172A" font-size="10.8" font-weight="500">Code</text>
+  <text x="2320" y="1312" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar(450)</text>
+  <rect x="2038" y="1319" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1332" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="2320" y="1332" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="2072" y="1352" fill="#0F172A" font-size="10.8" font-weight="500">Description</text>
+  <text x="2320" y="1352" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <rect x="2038" y="1359" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1372" fill="#475569" font-size="10.8" font-weight="500">ReferenceId</text>
+  <text x="2320" y="1372" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <text x="2072" y="1392" fill="#475569" font-size="10.8" font-weight="500">ReferenceType</text>
+  <text x="2320" y="1392" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="2038" y="1399" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1412" fill="#0F172A" font-size="10.8" font-weight="500">Status</text>
+  <text x="2320" y="1412" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="2072" y="1432" fill="#0F172A" font-size="10.8" font-weight="500">Subject</text>
+  <text x="2320" y="1432" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="2036" y="1464" width="294" height="180" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="2036" y="1464" width="294" height="30" rx="9" fill="#6D28D9"/>
+  <rect x="2036" y="1485" width="294" height="9" fill="#6D28D9"/>
+  <text x="2048" y="1484" fill="#FFFFFF" font-size="12.5" font-weight="800">SupportMessages</text>
+  <text x="2320" y="1483" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">7 cols</text>
+  <rect x="2044" y="1500" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="2055" y="1510" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="2072" y="1510" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="2320" y="1510" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="1517" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="2044" y="1520" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="2055" y="1530" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="2072" y="1530" fill="#0F172A" font-size="10.8" font-weight="700">TicketId</text>
+  <text x="2320" y="1530" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="2072" y="1550" fill="#475569" font-size="10.8" font-weight="500">AuthorName</text>
+  <text x="2320" y="1550" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="2038" y="1557" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1570" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="2320" y="1570" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="2072" y="1590" fill="#475569" font-size="10.8" font-weight="500">FileId</text>
+  <text x="2320" y="1590" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="2038" y="1597" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1610" fill="#0F172A" font-size="10.8" font-weight="500">FromSupport</text>
+  <text x="2320" y="1610" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+  <text x="2072" y="1630" fill="#0F172A" font-size="10.8" font-weight="500">Text</text>
+  <text x="2320" y="1630" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="2036" y="1662" width="294" height="200" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="2036" y="1662" width="294" height="30" rx="9" fill="#6D28D9"/>
+  <rect x="2036" y="1683" width="294" height="9" fill="#6D28D9"/>
+  <text x="2048" y="1682" fill="#FFFFFF" font-size="12.5" font-weight="800">EmergencyEvents</text>
+  <text x="2320" y="1681" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">8 cols</text>
+  <rect x="2044" y="1698" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="2055" y="1708" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="2072" y="1708" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="2320" y="1708" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="1715" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="2044" y="1718" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="2055" y="1728" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="2072" y="1728" fill="#0F172A" font-size="10.8" font-weight="700">UserId</text>
+  <text x="2320" y="1728" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <text x="2072" y="1748" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="2320" y="1748" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="2038" y="1755" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1768" fill="#0F172A" font-size="10.8" font-weight="500">Latitude</text>
+  <text x="2320" y="1768" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float</text>
+  <text x="2072" y="1788" fill="#0F172A" font-size="10.8" font-weight="500">Longitude</text>
+  <text x="2320" y="1788" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">float</text>
+  <rect x="2038" y="1795" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1808" fill="#475569" font-size="10.8" font-weight="500">Note</text>
+  <text x="2320" y="1808" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="2072" y="1828" fill="#475569" font-size="10.8" font-weight="500">RequestId</text>
+  <text x="2320" y="1828" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="2038" y="1835" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1848" fill="#0F172A" font-size="10.8" font-weight="500">Resolved</text>
+  <text x="2320" y="1848" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">bit</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="2036" y="1880" width="294" height="220" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="2036" y="1880" width="294" height="30" rx="9" fill="#6D28D9"/>
+  <rect x="2036" y="1901" width="294" height="9" fill="#6D28D9"/>
+  <text x="2048" y="1900" fill="#FFFFFF" font-size="12.5" font-weight="800">SafetyReports</text>
+  <text x="2320" y="1899" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">9 cols</text>
+  <rect x="2044" y="1916" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="2055" y="1926" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="2072" y="1926" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="2320" y="1926" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="1933" width="290" height="20" fill="#F8FAFC"/>
+  <rect x="2044" y="1936" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="2055" y="1946" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="2072" y="1946" fill="#475569" font-size="10.8" font-weight="700">ReportedUserId</text>
+  <text x="2320" y="1946" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="2044" y="1956" width="22" height="13" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+  <text x="2055" y="1966" text-anchor="middle" fill="#1D4ED8" font-size="8.5" font-weight="800">FK</text>
+  <text x="2072" y="1966" fill="#0F172A" font-size="10.8" font-weight="700">ReporterId</text>
+  <text x="2320" y="1966" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="1973" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="1986" fill="#0F172A" font-size="10.8" font-weight="500">Category</text>
+  <text x="2320" y="1986" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="2072" y="2006" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="2320" y="2006" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <rect x="2038" y="2013" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="2026" fill="#0F172A" font-size="10.8" font-weight="500">Description</text>
+  <text x="2320" y="2026" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="2072" y="2046" fill="#475569" font-size="10.8" font-weight="500">RequestId</text>
+  <text x="2320" y="2046" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid?</text>
+  <rect x="2038" y="2053" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="2066" fill="#475569" font-size="10.8" font-weight="500">ReviewNote</text>
+  <text x="2320" y="2066" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="2072" y="2086" fill="#0F172A" font-size="10.8" font-weight="500">Status</text>
+  <text x="2320" y="2086" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+</g>
+<g filter="url(#cardShadow)">
+  <rect x="2036" y="2118" width="294" height="240" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="2036" y="2118" width="294" height="30" rx="9" fill="#6D28D9"/>
+  <rect x="2036" y="2139" width="294" height="9" fill="#6D28D9"/>
+  <text x="2048" y="2138" fill="#FFFFFF" font-size="12.5" font-weight="800">AuditLogs</text>
+  <text x="2320" y="2137" text-anchor="end" fill="#E2E8F0" font-size="10" font-weight="600">10 cols</text>
+  <rect x="2044" y="2154" width="22" height="13" rx="3" fill="#FEF3C7" stroke="#F59E0B" stroke-width="0.8"/>
+  <text x="2055" y="2164" text-anchor="middle" fill="#B45309" font-size="8.5" font-weight="800">PK</text>
+  <text x="2072" y="2164" fill="#0F172A" font-size="10.8" font-weight="700">Id</text>
+  <text x="2320" y="2164" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="2171" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="2184" fill="#0F172A" font-size="10.8" font-weight="500">Action</text>
+  <text x="2320" y="2184" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="2072" y="2204" fill="#0F172A" font-size="10.8" font-weight="500">ActorId</text>
+  <text x="2320" y="2204" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">guid</text>
+  <rect x="2038" y="2211" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="2224" fill="#475569" font-size="10.8" font-weight="500">AfterJson</text>
+  <text x="2320" y="2224" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <text x="2072" y="2244" fill="#475569" font-size="10.8" font-weight="500">BeforeJson</text>
+  <text x="2320" y="2244" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="2038" y="2251" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="2264" fill="#0F172A" font-size="10.8" font-weight="500">CreatedAt</text>
+  <text x="2320" y="2264" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">datetime</text>
+  <text x="2072" y="2284" fill="#475569" font-size="10.8" font-weight="500">EntityId</text>
+  <text x="2320" y="2284" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="2038" y="2291" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="2304" fill="#0F172A" font-size="10.8" font-weight="500">EntityType</text>
+  <text x="2320" y="2304" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar</text>
+  <text x="2072" y="2324" fill="#475569" font-size="10.8" font-weight="500">Note</text>
+  <text x="2320" y="2324" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+  <rect x="2038" y="2331" width="290" height="20" fill="#F8FAFC"/>
+  <text x="2072" y="2344" fill="#475569" font-size="10.8" font-weight="500">Reason</text>
+  <text x="2320" y="2344" text-anchor="end" fill="#64748B" font-size="9.8" font-family="Consolas, monospace">nvarchar?</text>
+</g>
+<text x="48" y="2424" fill="#475569" font-size="12" font-weight="600">Auxiliary Lookup &amp; Simulator Tables (also in DDL &amp; Data Dictionary): ProblemTypes, CancellationReasons, RejectReasons, ChecklistTemplates, Banks, WithdrawalEvents, NotificationPreferences, Faqs, LegalDocuments, PlatformSettingsVersions, Sequences, SimMessages, SimPaymentTransactions, SimPushes, AccountDeletionRequests, DeviceTokens.</text>
+</svg>

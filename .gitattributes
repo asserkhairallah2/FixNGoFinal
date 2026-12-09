@@ -1,0 +1,14 @@
+# GitHub Linguist classification for ASP.NET Core 8 (.NET C#) Clean Architecture
+
+*.cs linguist-detectable
+*.cshtml linguist-detectable
+
+legacy-prototype/* linguist-documentation
+legacy-prototype/** linguist-documentation
+reference/* linguist-documentation
+reference/** linguist-documentation
+docs/* linguist-documentation
+docs/** linguist-documentation
+client/* linguist-vendored
+client/** linguist-vendored
+*.jsx linguist-vendored
